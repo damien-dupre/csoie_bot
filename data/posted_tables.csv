@@ -1603,3 +1603,6 @@ HPM06,Residential Property Price Index,2026-12-16
 NGSDM01,Networked Gas Monthly Supply,2026-12-17
 NGSDM02,Networked Gas Monthly Demand,2026-12-17
 NGSD01,Networked Gas Daily Supply,2026-12-17
+NGSD02,Networked Gas Daily Demand,2026-12-17
+NIA13,Supply at Basic Prices (NACE Rev 2),2026-12-17
+NIA14,Use Table at Purchasers Prices,2026-12-17
