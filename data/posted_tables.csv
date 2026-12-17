@@ -1600,3 +1600,6 @@ BPA05,Exports and Imports of Services,2026-12-16
 HPA05,Market-based Household Purchases of Residential Dwellings,2026-12-16
 HPA02,Residential Dwelling Property Transactions,2026-12-16
 HPM06,Residential Property Price Index,2026-12-16
+NGSDM01,Networked Gas Monthly Supply,2026-12-17
+NGSDM02,Networked Gas Monthly Demand,2026-12-17
+NGSD01,Networked Gas Daily Supply,2026-12-17
