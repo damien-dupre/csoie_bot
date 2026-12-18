@@ -1606,3 +1606,6 @@ NGSD01,Networked Gas Daily Supply,2026-12-17
 NGSD02,Networked Gas Daily Demand,2026-12-17
 NIA13,Supply at Basic Prices (NACE Rev 2),2026-12-17
 NIA14,Use Table at Purchasers Prices,2026-12-17
+EIA03,Employee Series from Administrative Data Sources,2026-12-18
+EIA04,Employee Series from Administrative Data Sources,2026-12-18
+EIA05,Employee Series from Administrative Data Sources,2026-12-18
